@@ -143,18 +143,18 @@ const Navbar = ({ onSelectCategory, onSearch }) => {
               <div className="d-flex align-items-center cart">
                 <a href="/cart" className="nav-link text-dark" style={{ position: 'relative' }}>
                   <i
-                    className="bi bi-cart me-3"
+                    className="bi bi-cart me-4"
                     style={{ display: "flex", alignItems: "center" }}
                   >
                     Cart
                   </i>
                   {cartCount > 0 && (
-                    <span className="cart-count" aria-label={`Cart items: ${cartCount}`}>{cartCount}</span>
+                    <span className="cart-count me-3" aria-label={`Cart items: ${cartCount}`}>{cartCount}</span>
                   )}
                 </a>
                 {/* <form className="d-flex" role="search" onSubmit={handleSearch} id="searchForm"> */}
                 <input
-                  className="form-control me-3"
+                  className="form-control me-4"
                   type="search"
                   placeholder="Search"
                   aria-label="Search"
